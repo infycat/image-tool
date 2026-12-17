@@ -1,4 +1,4 @@
-# <img src="icon.png" width="72" height="72" alt=""> Batch BG Remover｜批量去背景工具
+<h1><img src="icon.png" width="72" height="72" align="absmiddle" alt=""> image-tool</h1>
 
 [![Platform: Windows](https://img.shields.io/badge/platform-Windows-0078D4?logo=windows)](https://github.com/infycat/image-tool/releases/latest)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
