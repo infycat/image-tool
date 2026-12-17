@@ -1,4 +1,4 @@
-<h1><img src="icon.png" width="72" height="72" align="absmiddle" alt=""> image-tool</h1>
+<h1><img src="icon.png" width="48" height="48" align="absmiddle" alt=""> image-tool</h1>
 
 [![Platform: Windows](https://img.shields.io/badge/platform-Windows-0078D4?logo=windows)](https://github.com/infycat/image-tool/releases/latest)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
@@ -6,8 +6,6 @@
 [![MIT Licensed](https://img.shields.io/badge/license-MIT-brightgreen.svg?style=flat-square)](LICENSE)
 
 一款重視隱私的 Windows 批量圖片去背景工具。所有圖片均在本機處理，不需網路，也不會上傳到任何伺服器。除了透明背景輸出，也支援批量旋轉、翻轉、裁切、即時預覽與命令列操作。
-
-![Batch BG Remover icon](icon.png)
 
 > [!IMPORTANT]
 > **免責聲明（下載前請先閱讀）**
